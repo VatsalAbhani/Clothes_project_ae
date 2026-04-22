@@ -8,6 +8,22 @@ Nosomi is a Dubai-born premium womenswear label building a climate-smart wardrob
 
 ---
 
+## Executive summary
+
+**What.** A Dubai-born premium womenswear label — linen co-ord sets, lightweight coats, modest-by-choice daywear, and feminine one-piece swim — cut for the light and made for the heat.
+
+**Who.** Dubai-based women, 28–40, HHI AED 500K+, already shopping Aritzia / Toteme / Bouguessa / The Giving Movement, buying 2–4 premium pieces per year in the AED 600–2,500 band.
+
+**How.** Small pre-order drops. Original prints commissioned per drop (IP owned). 100% natural-fibre fabrics, sourced from Zhejiang and Guangzhou via a retained sourcing agent. DTC on Shopify + Instagram + Dubai pop-ups. No wholesale, no marketplaces, no paid influencers above AED 5K in Year 1.
+
+**When.** 3–4 month build. Drop 01 *First Light* launches M3–M4 with an Alserkal pop-up the same weekend. Ramadan/Eid edit M6–M7. Autumn drop M10–M11.
+
+**How much.** AED 162K working budget across sampling, inventory, licence, brand, shoot, pop-up, and 3-month runway. Targets: 75%+ gross margin, 60% sell-through at D60, 20%+ repeat at D120.
+
+**Why it wins.** Climate-specific positioning (natural fibres built for 45°C), modesty-optional silhouettes that work covered or open, original print IP, a pre-order cash model, and a quiet-luxury voice that never chases trends.
+
+---
+
 ## Table of contents
 
 1. [Brand snapshot](#1-brand-snapshot)
@@ -93,7 +109,7 @@ Nosomi is a Dubai-born premium womenswear label building a climate-smart wardrob
 | 7 | One-piece swim — floral halter | Same, with exclusive print | Sun-faded coral, muted jade | 620 |
 | 8 | Beach cover-up shirt (unisex-leaning) | Ramie-linen | Bone, sand | 490 |
 
-**Sizing.** XS–XL (6 sizes), graded off a Dubai fit-model in the target demographic. Swim is graded to its own tech-pack standard.
+**Sizing.** XS–XL (plus optional XXL on select RTW styles), graded off a Dubai fit-model in the target demographic. Size curve weighted to S–M — see `/product/drop-01-linesheet.md` for the full distribution and D30/D60 reorder rules. Swim is graded to its own tech-pack standard.
 
 ### 4.2 Drop cadence — Year 1
 
@@ -107,6 +123,16 @@ Nosomi is a Dubai-born premium womenswear label building a climate-smart wardrob
 ### 4.3 Print as IP
 
 Every drop features **one original floral print** commissioned from a regional illustrator (Dubai / Beirut / Istanbul), flat fee or royalty (AED 4–8K). The print IP belongs to Nosomi. Fabrics and silhouettes can be copied; an original catalogued print can't.
+
+### 4.4 Swim category — validation gate
+
+Swim is two of eight Drop 01 styles — ~25% of the unit mix and the riskiest part of the line. One-piece is modest-adjacent but not fully modest, and doesn't map cleanly onto the Aritzia-trained buyer either.
+
+**Before committing swim bulk, clear one of:**
+- **Waitlist signal:** ≥ 25% of waitlist sign-ups select swim in the preference form.
+- **Pop-up signal:** ≥ 15% of conversions at the pre-launch trunk show are swim.
+
+If neither clears, move swim to Drop 02 and backfill Drop 01 with a second co-ord colourway. Revisit swim strategy at M6 with real sell-through data.
 
 ---
 
@@ -147,8 +173,7 @@ Every drop features **one original floral print** commissioned from a regional i
 
 ### 6.3 Tagline
 
-- **beyond minimal** — default, keep.
-- A/B candidates for social creative: *wearable stillness* · *less, beautifully* · *cut for the light* · *the quiet wardrobe*.
+**beyond minimal** — canonical. Single tagline, no A/B in paid creative. Alternate lines explored during naming (*wearable stillness*, *less, beautifully*, *cut for the light*, *the quiet wardrobe*) are archived in the decision log.
 
 ---
 
@@ -204,6 +229,10 @@ Every drop features **one original floral print** commissioned from a regional i
 - **Blended gross margin, drop-level:** 72–78%.
 - **Contribution margin after variable marketing & ops:** 35%+.
 - **Any style < 70% GM:** rework pricing or fabric spec.
+
+### 8.3 LTV model
+
+Per-SKU contribution after variable costs and a full cohort LTV model (AOV, repeat curve, CAC ceilings) live in `/finance/unit-economics.md`. Headline: **~AED 622 12-month LTV per acquired customer**, implying a **CAC ceiling of AED 207 at the 3.0 LTV/CAC target**. Competitor price benchmarks in `/product/competitor-pricing.md`.
 
 ---
 
@@ -280,24 +309,27 @@ Explicit no's for Year 1: no wholesale, no Amazon-style marketplaces, no Namshi 
 
 ## 12. Financial plan (first 6 months)
 
-### 12.1 Budget allocation — AED 150K target, AED ~145K compressed
+### 12.1 Budget allocation — AED 162K working budget (compressed from 200K draft)
 
 | Bucket | AED | % | Notes |
 |---|---|---|---|
-| Inventory (Drop 01 bulk, ~150 units blended) | 55,000 | 38% | Pre-order cash-flows this; 30% deposit ≈ 17K upfront |
-| Sampling (2 rounds, compressed from 3) | 8,000 | 6% | Proto + PPS; skip mid-round on lower-risk styles |
-| Freight + duty + VAT + clearance | 10,000 | 7% | Sea LCL + customs broker |
-| Trade licence (IFZA) + UAE-only TM Y1 | 23,000 | 16% | Licence 14K + TM 9K |
+| Inventory (Drop 01 bulk, ~150 units blended) | 55,000 | 34% | Pre-order cash-flows this; 30% deposit ≈ 17K upfront |
+| Sampling (2 rounds, compressed from 3) | 8,000 | 5% | Proto + PPS; skip mid-round on lower-risk styles |
+| Freight + duty + VAT + clearance | 10,000 | 6% | Sea LCL + customs broker |
+| Trade licence (IFZA) + UAE-only TM Y1 | 23,000 | 14% | Licence 14K + TM 9K |
 | Shopify + apps + domain (annual) | 6,000 | 4% | Shopify + Klaviyo + Gorgias starter |
-| Photoshoot (guerilla 2-day) | 12,000 | 8% | 1 hybrid shooter + 1 model + Dubai locations |
-| Brand identity (freelance designer) | 10,000 | 7% | Logo, type, packaging |
-| Pop-up Alserkal (rent + light fit-out) | 12,000 | 8% | Rails, signage, lighting hire |
-| Packaging (dust bags, mailers, cards × 300) | 8,000 | 6% | Recycled / unbleached |
+| Photoshoot (guerilla 2-day) | 12,000 | 7% | 1 hybrid shooter + 1 model + Dubai locations |
+| Brand identity (freelance designer) | 10,000 | 6% | Logo, type, packaging |
+| Pop-up Alserkal (rent + light fit-out) | 12,000 | 7% | Rails, signage, lighting hire |
+| Packaging (dust bags, mailers, cards × 300) | 8,000 | 5% | Recycled / unbleached |
 | Sourcing agent retainer (3 months) | 9,000 | 6% | ~USD 800/mo |
-| Paid media reserve (Month 4–6 only) | 4,000 | 3% | Deferred; fund rest from revenue |
-| **Cuts vs. 200K draft** | *(−AED 55K: PR retainer, 3rd sample round, flagship shoot, international TM, paid media reserve)* | | |
+| Paid media reserve (Month 4–6 only) | 4,000 | 2% | Deferred; fund rest from revenue |
 | Contingency | 5,000 | 3% | Hold back |
-| **Total** | **~145,000** | **100%** | Within AED 150K |
+| **Total** | **162,000** | **~100%** | (rounding, actual 99%) |
+
+**Cuts vs. 200K draft (AED 38K):** PR retainer, 3rd sample round, flagship-shoot premium over guerilla, international TM (deferred to Year 2).
+
+**If the AED 150K cap is hard,** see `/finance/budget.md` for the AED 12K of further cuts (shoot, brand identity, pop-up fit-out, contingency). Inventory, licence, sampling, and freight are non-negotiable.
 
 ### 12.2 Revenue projection — Drop 01 conservative case
 
@@ -365,42 +397,24 @@ Explicit no's for Year 1: no wholesale, no Amazon-style marketplaces, no Namshi 
 
 ## 16. Appendix
 
-### 16.1 Files to create next (post-README)
+### 16.1 Repo map
 
 | Path | Purpose |
 |---|---|
-| `/brand/brand-book.md` | Expanded identity — typography specimens, palette hex, usage examples |
-| `/product/drop-01-linesheet.md` | Full SKU table with tech pack links, fabric specs, costings |
-| `/sourcing/factory-shortlist.md` | Vetted factories — certs, MOQs, contact, sample status |
-| `/ops/launch-checklist.md` | Day −90 → Day +30 checklist, owner per task |
-| `/legal/` | TM filings, licence docs, VAT registration, contracts |
-| `/.gitignore` | Standard + `*.ai`, `*.psd`, `/assets/raw/` |
+| `/brand/brand-book.md` | Expanded identity — typography, palette hex, usage examples |
+| `/product/drop-01-linesheet.md` | Full SKU table, size curve, reorder rules, sample status |
+| `/product/competitor-pricing.md` | Quarterly competitor price matrix |
+| `/sourcing/factory-shortlist.md` | Vetted factories — certs, MOQs, sample status, agent brief |
+| `/ops/launch-checklist.md` | Day −90 → Day +30 checklist with owners |
+| `/finance/budget.md` | Working budget and cashflow timing |
+| `/finance/unit-economics.md` | Per-SKU contribution and cohort LTV model |
+| `/legal/` | TM filings, licence, VAT, contracts, policies |
+| `/decisions/` | Dated decision log — one file per reversible call |
+| `/appendix/contacts.md` | Contact shortlist to fill in Week 1 |
+| `/appendix/glossary.md` | Industry terms and acronyms |
+| `.gitignore` | macOS, design source files, raw assets, secrets, signed legal |
 
-### 16.2 Contact shortlist (to fill in Week 1)
-
-- **Sourcing agent (Guangzhou):** _TBD_
-- **Linen mill (Shaoxing):** _TBD_
-- **Swim factory (Guangzhou):** _TBD_
-- **Print illustrator:** _TBD_
-- **Brand designer:** _TBD_
-- **Photographer:** _TBD_
-- **UAE TM attorney:** _TBD_
-- **IFZA PRO / licensing agent:** _TBD_
-- **Customs broker (Jebel Ali):** _TBD_
-
-### 16.3 Glossary
-
-- **FOB** — Free On Board. Price at Chinese port, buyer pays shipping onward.
-- **CIF** — Cost, Insurance, Freight. Used as UAE customs valuation base.
-- **MOQ** — Minimum Order Quantity per style/colour.
-- **PPS** — Pre-Production Sample. Final sealed sample before bulk; must be signed off.
-- **AQL 2.5** — Acceptable Quality Level 2.5 — standard inspection threshold for premium apparel.
-- **CMT** — Cut, Make, Trim. Garment-construction cost excluding fabric.
-- **GSM** — Grams per square metre. Fabric weight.
-- **BSCI / SEDEX / WRAP / Oeko-Tex** — social compliance and material-safety certifications for factories and fabrics.
-- **DTC** — Direct to Consumer.
-
-### 16.4 One-paragraph elevator pitch
+### 16.2 One-paragraph elevator pitch
 
 > *Nosomi is a Dubai-born premium womenswear label building a climate-smart wardrobe for the modern GCC woman — linen co-ord sets, lightweight coats, modest-by-choice daywear, and feminine one-piece swim, cut for the light and made for the heat. Small drops. Pre-order. Original prints. Quiet luxury. **Beyond minimal.***
 
